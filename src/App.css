@@ -1,0 +1,75 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f8f2ff;
+}
+
+.App {
+  text-align: center;
+  padding: 40px;
+  display: flex;
+  margin: 0 auto;
+}
+
+button {
+  padding: 10px 18px;
+  margin: 8px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #7d5fff;
+  color: white;
+  font-size: 16px;
+}
+
+button:hover {
+  background: #6549d6;
+}
+
+.card {
+  width: 420px;
+  margin: 30px auto;
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,.2);
+}
+
+.card img {
+  width: 320px;
+  border-radius: 12px;
+}
+
+.card p {
+  background: #ece5ff;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background: #d9ceff;
+  transition: 0.3s ease;
+}
+
+.ban-list {
+  margin-top: 20px;
+  background-color: #c7bded;
+  margin-left: 20px;
+  width: 200px; 
+  padding: 10px;
+  border-radius: 10px; 
+}
+
+.discover-button{
+  background: white;
+  color: black;
+  border: 1px solid purple;
+}
+
+.discover-button:hover{
+  background: black;
+  color: white;
+  transition: 0.3s ease;
+}
